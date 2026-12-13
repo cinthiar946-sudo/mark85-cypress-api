@@ -1,0 +1,29 @@
+{
+  "name": "mark85-cypress-api",
+  "version": "1.0.0",
+  "description": "projetos de testes do API Mark85",
+  "keywords": [
+    "cypress",
+    "api",
+    "mark85",
+    "mongodb",
+    "rebbimq"
+  ],
+  "license": "ISC",
+  "author": "Cinthia QA",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cypress run"
+  },
+  "devDependencies": {
+    "allure": "^3.34.1",
+    "allure-cypress": "^3.16.0",
+    "cypress": "^16.1.1",
+    "cypress-plugin-api": "^2.12.3",
+    "dotenv": "^18.0.10"
+  },
+  "dependencies": {
+    "mongodb": "^7.7.0"
+  }
+}

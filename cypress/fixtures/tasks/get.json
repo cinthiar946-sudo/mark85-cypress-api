@@ -1,0 +1,58 @@
+{
+    "list": {
+        "user": {
+            "name": "Rosilene Magno",
+            "email": "Rosilene@gmail.com",
+            "password": "123456"
+        },
+        "tasks": [
+            {
+                "name": "Mock test 1",
+                "tags": [
+                    "Saude",
+                    "Amor"
+                ]
+            },
+            {
+                "name": "Mock test 2",
+                "tags": [
+                    "Saude",
+                    "Felicidade",
+                    "Amor"
+                ]
+            },
+            {
+                "name": "Mock test 3",
+                "tags": [
+                    "Felicidade",
+                    "Amor"
+                ]
+            }
+        ]
+    },
+    "unique": {
+        "user": {
+            "name": "Evandro Ramos",
+            "email": "Evandro@gmail.com",
+            "password": "qa3456"
+        },
+        "task": {
+            "name": "Deus na frente",
+            "tags": [
+                "Saude",
+                "Felicidade",
+                "Amor"
+            ]
+        }
+    },
+    "not_found": {
+        "user": {
+            "name": "cinthia foquete",
+            "email": "cinthiaQA6@gmail.com",
+            "password": "qa1234"
+        },
+        "task": {
+            "name": "Vou crescer"
+        }
+    }
+}

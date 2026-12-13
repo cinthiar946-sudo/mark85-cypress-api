@@ -1,0 +1,27 @@
+{
+    "create": {
+        "user": {
+            "name": "maya may",
+            "email": "mayamay@gmail.com",
+            "password": "admin"
+        },
+        "task": {
+            "name": "Pagar fatura do meu cartao",
+            "tags": [
+                "mercado livre",
+                "santander",
+                "wise"
+            ]
+        }
+    },
+    "dup_task": {
+        "user": {
+            "name": "felipe anselmo",
+            "email": "felipedev@gmail.com",
+            "password": "123456"
+        },
+        "task": {
+            "name": "Pagar a renda"
+        }
+    }
+}

@@ -1,0 +1,35 @@
+{
+    "login": {
+        "name": "maya may",
+        "email": "mayamay@gmail.com",
+        "password": "admin"
+    },
+    "inv_pass": {
+        "email": "cinthiaQA@gmail.com",
+        "password": "failtest"
+    },
+    "email_404": {
+        "email": "404QA@gmail.com",
+        "password": "123456"
+    },
+    "create": {
+        "name": "Cinthia QA",
+        "email": "cinthiaQA@gmail.com",
+        "password": "admin"
+    },
+     "dup_email": {
+        "name": "Cinthia QA3",
+        "email": "cinthiaQA3@gmail.com",
+        "password": "admin"
+    },
+     "required": {
+        "name": "Cinthia QA3",
+        "email": "cinthiaQA3@gmail.com",
+        "password": "admin"
+    },
+    "sucesso": {
+        "name": "Cinthia QA2",
+        "email": "cinthiaQA2@gmail.com",
+        "password": "admin"
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "update": {
+        "user": {
+            "name": "Steve Jobs",
+            "email": "jobs@next.com",
+            "password": "qa3456"
+        },
+        "task": {
+            "name": "Vou definir técnica de arquitetura",
+            "tags": [
+                "api",
+                "qa"
+            
+            ]
+        }
+    },
+    "not_found": {
+        "user": {
+            "name": "steve Woz",
+            "email": "woz@apple.com",
+            "password": "qa1234"
+        },
+        "task": {
+            "name": "Costruir minha própria API"
+        }
+    }
+}

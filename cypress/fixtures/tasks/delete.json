@@ -1,0 +1,27 @@
+{
+    "remove": {
+        "user": {
+            "name": "Paulina Magno",
+            "email": "Paulina@gmail.com",
+            "password": "qa3456"
+        },
+        "task": {
+            "name": "Deus na frente",
+            "tags": [
+                "Saude",
+                "Felicidade",
+                "Amor"
+            ]
+        }
+    },
+    "not_found": {
+        "user": {
+            "name": "Rosilene Magno",
+            "email": "Rosilene@gmail.com",
+            "password": "qa1234"
+        },
+        "task": {
+            "name": "Vou crescer"
+        }
+    }
+}
